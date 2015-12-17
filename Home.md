@@ -1,7 +1,4 @@
-#Calculate Command
-Usage: `/Calculate <number> <symbol> <number> [symbol] [number]` Syntax in <> are required and [] are optional. You can add as many extra symbol-number groups as you want, but always end in a number. Decimal and negative numbers are considered valid.
-
-`Calculate` can be substituted for `calculate`, `Calc`, or `calc` in the above command.
-
-Acceptable symbols are Addition (+), Subtraction (-), Multiplication (*), Division (/), and Remainder (%).
-
+#MineCalc
+I created this mod mainly so I could do math ingame, but specifically for the remainder function. This mod is currently for Forge 1.7.10 but I plan on adding a 1.8 branch soon.
+##Whats left
+* Add Calculate functionality to the dedicated server console
