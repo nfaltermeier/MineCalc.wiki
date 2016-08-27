@@ -1,4 +1,2 @@
 #MineCalc
-I created this mod mainly so I could do math ingame, but specifically for the remainder function. This mod is currently for Forge 1.7.10 but I plan on adding a 1.8 branch soon.
-##Whats left
-* Add Calculate functionality to the dedicated server console
+This is a mod that I designed for convenience and speed. I hated always having to switch windows to figure out how many iron ingots I needed. I really liked what came of it and decided to share it.
