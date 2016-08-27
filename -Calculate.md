@@ -1,0 +1,23 @@
+#Calculate Command
+Usage: `/Calculate <number><symbol><number>[symbol][number]` Syntax in <> are required and [] are optional. You can add as many extra symbol-number groups as you want, but always end in a number. Decimal and negative numbers are considered valid.
+
+`Calculate` can be substituted for `calculate`, `Calc`, or `calc` in the above command.
+
+##Symbols
+| Mathematical Operation | In-game Symbol | Number before | Number after |
+|------------------------|----------------|---------------|--------------|
+| Addition               | +              | Addend 1      | Addend 2     |
+| Subtraction            | -              | Minuend       | Subtrahend   |
+| Multiplication         | *, X, x        | Factor 1      | Factor 2     |
+| Division               | /              | Numerator     | Denominator  |
+| Exponents              | ^              | Base          | Power        |
+| Roots                  | /-             | Radicand      | Degree       |
+
+##Special Numbers
+| In-game symbol | Effect                                               |
+|----------------|------------------------------------------------------|
+| L, l           | Represents the last valid output the player recieved |
+| PI, pi         | Represents the java Math.PI value of PI              |
+
+###Trivia
+* If you end a calculation with remainder instead of simply receiving the remainder you receive `[Whole number]R[Remainder]`. This is for calculating things such as how many stacks so you know the number of stacks and the remainder in 1 command.
