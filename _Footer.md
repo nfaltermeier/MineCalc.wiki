@@ -1,0 +1,1 @@
+[Home](https://github.com/Blackop778/MineCalc/wiki) | [/Calculate](https://github.com/Blackop778/MineCalc/wiki/-Calculate)
