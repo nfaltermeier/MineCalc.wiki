@@ -11,13 +11,14 @@ Usage: `/Calculate <number><symbol><number>[symbol][number]` Syntax in `<>` are 
 | Multiplication         | *, X, x        | Factor 1      | Factor 2     |
 | Division               | /              | Numerator     | Denominator  |
 | Exponents              | ^              | Base          | Power        |
-| Roots                  | /-             | Radicand      | Degree       |
+| Roots                  | /--            | Radicand      | Degree       |
 
 ##Special Numbers
 | In-game symbol | Effect                                               |
 |----------------|------------------------------------------------------|
 | L, l           | Represents the last valid output the player recieved |
 | PI, pi         | Represents the java Math.PI value of PI              |
+| E, e           | Represents the java Math.E value of Euler's number   |
 
 ###Trivia
 * If you end a calculation with remainder instead of simply receiving the remainder you receive `[Whole number]R[Remainder]`. This is for calculating things such as how many stacks so you know the number of stacks and the remainder in 1 command.
