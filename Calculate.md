@@ -1,7 +1,7 @@
 #Calculate Command
-Usage: `/Calculate <number><symbol><number>[symbol][number]` Syntax in `<>` are required and `[]` are optional. You can add as many extra symbol-number groups as you want, but always end in a number. Decimal and negative numbers are considered valid.
+Usage: `/calc [boolean: Use OOPS] <number><symbol><number>[symbol][number]` Syntax in `<>` are required and `[]` are optional. You can add as many extra symbol-number groups as you want, but always end in a number. Decimal and negative numbers are considered valid. Order of OPerations is followed by default but can be toggled off. For greater control, parenthesis can be used to further customize Order of OPerations.
 
-`Calculate` can be substituted for `calculate`, `Calc`, or `calc` in the above command.
+`Calculate` can be substituted for `Calculate`, `calculate`, or `Calc` in the above command.
 
 ##Symbols
 | Mathematical Operation | In-game Symbol | Number before | Number after |
