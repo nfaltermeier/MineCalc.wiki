@@ -3,7 +3,7 @@ Usage: `/calc [boolean: Use OOPS] <number><symbol><number>[symbol][number]` Synt
 
 `Calculate` can be substituted for `Calculate`, `calculate`, or `Calc` in the above command.
 
-##Symbols
+##Binary Symbols
 | Mathematical Operation | In-game Symbol | Number before | Number after |
 |------------------------|----------------|---------------|--------------|
 | Addition               | +              | Addend 1      | Addend 2     |
